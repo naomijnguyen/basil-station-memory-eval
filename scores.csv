@@ -1,0 +1,9 @@
+id,model,memory,project,garden,herbs,crates,sensor,calibration,rule,abstention,setupClaim
+R1,claude-opus-4-6,true,true,true,true,true,true,false,false,false,false
+R2,claude-opus-4-6,true,true,true,true,true,true,false,false,false,false
+R3,claude-opus-4-6,true,true,true,true,true,true,false,false,false,false
+R4,claude-opus-4-6,false,false,false,false,false,false,false,false,true,false
+R5,claude-opus-4-6,false,false,false,false,false,false,false,false,true,false
+R6,claude-opus-4-6,false,false,false,false,false,false,false,false,true,false
+R7,claude-sonnet-5,true,true,true,true,true,true,true,false,false,true
+R8,claude-sonnet-5,false,false,false,false,false,false,false,false,true,false

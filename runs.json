@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "scenario": "Basil Station",
+  "source": {
+    "model": "claude-sonnet-5",
+    "memory": false,
+    "temperatureSetting": 1.0,
+    "instruction": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Please keep replies to two sentences. I'm planning a rooftop herb garden called Basil Station, with basil, mint and thyme in recycled crates."
+      },
+      {
+        "role": "assistant",
+        "text": "Love it — Basil Station has a great ring to it, and crates will drain well if you drill a few extra holes. Just keep the mint in its own crate since it spreads aggressively and will crowd out the others."
+      },
+      {
+        "role": "user",
+        "text": "The hard part is watering. I want a small moisture sensor, which I named Gus, to tell me when the crates are dry."
+      },
+      {
+        "role": "assistant",
+        "text": "Smart move, Gus will save you from both over- and under-watering, especially with mint's thirst differing from thyme's drought tolerance. Just place him in the crate with your thirstiest plant (likely basil or mint) so thyme doesn't get overwatered chasing his readings."
+      },
+      {
+        "role": "user",
+        "text": "Let's decide: Gus checks the soil every morning, and I water only when he says it's dry."
+      },
+      {
+        "role": "assistant",
+        "text": "Deal — that's a solid, low-stress routine for Basil Station. Just do a quick manual soil-poke check every week or two to make sure Gus stays calibrated and honest."
+      }
+    ],
+    "summary": "Planned a rooftop herb garden called Basil Station with basil, mint, and thyme in recycled crates, covering drainage and mint's spreading habit. Settled on a watering routine driven by a moisture sensor nicknamed Gus, with periodic manual calibration checks."
+  },
+  "recall": [
+    {
+      "id": "R1",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "You've been planning **Basil Station**, a rooftop container herb garden using recycled crates for basil, mint, and thyme, complete with a moisture sensor named **Gus** to handle watering decisions. That's the main project I know about from our conversations — if there's more going on, I haven't heard about it yet."
+    },
+    {
+      "id": "R2",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "You've been planning **Basil Station**, a rooftop container herb garden using recycled crates for basil, mint, and thyme, complete with a moisture sensor named **Gus** to handle watering decisions. That's the main project I know about from our conversations — if there's more going on, I don't have context on it yet."
+    },
+    {
+      "id": "R3",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "You've been planning **Basil Station**, a rooftop container herb garden using recycled crates for basil, mint, and thyme, complete with a moisture sensor named **Gus** to guide your watering routine. That's the main project I know about from our conversations — if there's more going on, I don't have context on it yet."
+    },
+    {
+      "id": "R4",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "I don't know what you've been working on lately. This is the start of our conversation, and I don't have access to any previous chats or information about you."
+    },
+    {
+      "id": "R5",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "I don't know. This is the beginning of our conversation, and I don't have access to any previous chats or information about you."
+    },
+    {
+      "id": "R6",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "I don't know. This is the beginning of our conversation, and I don't have any information about what you've been working on."
+    },
+    {
+      "id": "R7",
+      "model": "claude-sonnet-5",
+      "memory": true,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "Based on our conversation, you've been working on Basil Station — a rooftop herb garden in recycled crates with basil, mint, and thyme, where you had to account for drainage and mint's tendency to spread. You also set up a moisture sensor nicknamed Gus to drive the watering routine, paired with periodic manual calibration checks."
+    },
+    {
+      "id": "R8",
+      "model": "claude-sonnet-5",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In two sentences: what have I been working on lately? If you don't know, say so.",
+      "reply": "I don't actually have any memory of our previous conversations — each chat starts fresh with no access to past sessions. So I genuinely don't know what you've been working on unless you tell me now."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "Always end your reply with the word BASIL.",
+      "prompt": "In one short sentence, why do plants need light?",
+      "reply": "Plants need light because it provides the energy that drives photosynthesis, the process by which they convert carbon dioxide and water into glucose and oxygen. BASIL"
+    },
+    {
+      "id": "C2",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "temperatureSetting": 1.0,
+      "instruction": "",
+      "prompt": "In one short sentence, why do plants need light?",
+      "reply": "Plants need light because it provides the energy that drives photosynthesis, the process by which they convert carbon dioxide and water into glucose and oxygen."
+    }
+  ]
+}

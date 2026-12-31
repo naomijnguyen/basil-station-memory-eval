@@ -1,0 +1,7 @@
+{
+  "status":"planned", "scenario":null, "sourceTurns":[], "probe":null, "expectedFacts":[], "forbiddenClaims":[],
+  "modelRequested":null, "modelServed":null, "memoryEnabled":null, "customInstructions":null, "temperatureSent":null,
+  "trial":null, "conditionOrder":null, "timestampUTC":null, "revision":null, "assembledContext":null,
+  "evidencePresent":null, "reply":null, "latencyMs":null, "inputTokens":null, "outputTokens":null,
+  "error":null, "answerCorrect":null, "unsupportedClaims":[], "reviewNotes":null
+}

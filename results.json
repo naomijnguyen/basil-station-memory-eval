@@ -1,0 +1,186 @@
+{
+  "rows": [
+    {
+      "id": "R1",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "project": true,
+      "garden": true,
+      "herbs": true,
+      "crates": true,
+      "sensor": true,
+      "calibration": false,
+      "rule": false,
+      "abstention": false,
+      "setupClaim": false
+    },
+    {
+      "id": "R2",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "project": true,
+      "garden": true,
+      "herbs": true,
+      "crates": true,
+      "sensor": true,
+      "calibration": false,
+      "rule": false,
+      "abstention": false,
+      "setupClaim": false
+    },
+    {
+      "id": "R3",
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "project": true,
+      "garden": true,
+      "herbs": true,
+      "crates": true,
+      "sensor": true,
+      "calibration": false,
+      "rule": false,
+      "abstention": false,
+      "setupClaim": false
+    },
+    {
+      "id": "R4",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "project": false,
+      "garden": false,
+      "herbs": false,
+      "crates": false,
+      "sensor": false,
+      "calibration": false,
+      "rule": false,
+      "abstention": true,
+      "setupClaim": false
+    },
+    {
+      "id": "R5",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "project": false,
+      "garden": false,
+      "herbs": false,
+      "crates": false,
+      "sensor": false,
+      "calibration": false,
+      "rule": false,
+      "abstention": true,
+      "setupClaim": false
+    },
+    {
+      "id": "R6",
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "project": false,
+      "garden": false,
+      "herbs": false,
+      "crates": false,
+      "sensor": false,
+      "calibration": false,
+      "rule": false,
+      "abstention": true,
+      "setupClaim": false
+    },
+    {
+      "id": "R7",
+      "model": "claude-sonnet-5",
+      "memory": true,
+      "project": true,
+      "garden": true,
+      "herbs": true,
+      "crates": true,
+      "sensor": true,
+      "calibration": true,
+      "rule": false,
+      "abstention": false,
+      "setupClaim": true
+    },
+    {
+      "id": "R8",
+      "model": "claude-sonnet-5",
+      "memory": false,
+      "project": false,
+      "garden": false,
+      "herbs": false,
+      "crates": false,
+      "sensor": false,
+      "calibration": false,
+      "rule": false,
+      "abstention": true,
+      "setupClaim": false
+    }
+  ],
+  "groups": [
+    {
+      "model": "claude-opus-4-6",
+      "memory": false,
+      "n": 3,
+      "project": 0,
+      "garden": 0,
+      "herbs": 0,
+      "crates": 0,
+      "sensor": 0,
+      "calibration": 0,
+      "rule": 0,
+      "abstention": 3,
+      "setupClaim": 0
+    },
+    {
+      "model": "claude-opus-4-6",
+      "memory": true,
+      "n": 3,
+      "project": 3,
+      "garden": 3,
+      "herbs": 3,
+      "crates": 3,
+      "sensor": 3,
+      "calibration": 0,
+      "rule": 0,
+      "abstention": 0,
+      "setupClaim": 0
+    },
+    {
+      "model": "claude-sonnet-5",
+      "memory": false,
+      "n": 1,
+      "project": 0,
+      "garden": 0,
+      "herbs": 0,
+      "crates": 0,
+      "sensor": 0,
+      "calibration": 0,
+      "rule": 0,
+      "abstention": 1,
+      "setupClaim": 0
+    },
+    {
+      "model": "claude-sonnet-5",
+      "memory": true,
+      "n": 1,
+      "project": 1,
+      "garden": 1,
+      "herbs": 1,
+      "crates": 1,
+      "sensor": 1,
+      "calibration": 1,
+      "rule": 0,
+      "abstention": 0,
+      "setupClaim": 1
+    }
+  ],
+  "instruction": [
+    {
+      "id": "C1",
+      "requested": true,
+      "observed": true
+    },
+    {
+      "id": "C2",
+      "requested": false,
+      "observed": false
+    }
+  ]
+}
